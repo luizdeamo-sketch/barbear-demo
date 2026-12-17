@@ -1,0 +1,21 @@
+Fotos de exemplo do catálogo "Monte seu visual" — banco de imagens Pexels (uso livre, sem exigência de atribuição).
+São fotos de exemplo (placeholder) para o piloto. A barbearia pode trocar por fotos reais
+(do próprio trabalho / Instagram) a qualquer momento: o catálogo é configuração, não código.
+
+Cabelo:
+  cabelo-moderno.jpg        - pexels.com/photo/5490244
+  cabelo-penteado.jpg       - pexels.com/photo/7909278
+  cabelo-cacheado.jpg       - pexels.com/photo/10617582
+  cabelo-estiloso.jpg       - pexels.com/photo/30782416
+  cabelo-maquina.jpg        - pexels.com/photo/39559268
+  cabelo-barbearia.jpg      - pexels.com/photo/12304508
+  cabelo-degrade-barba.jpg  - pexels.com/photo/35556916
+
+Barba:
+  barba-cheia.jpg           - pexels.com/photo/16698438
+  barba-natural.jpg         - pexels.com/photo/37239692
+  barba-desenhada.jpg       - pexels.com/photo/16778689
+  barba-bigode.jpg          - pexels.com/photo/19189097
+  barba-estilosa.jpg        - pexels.com/photo/30782417
+
+As demais fotos (degrade, social, navalhado, barba na navalha) são reaproveitadas de ../cortes/.

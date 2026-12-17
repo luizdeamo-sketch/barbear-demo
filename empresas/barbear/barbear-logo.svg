@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 64" role="img" aria-label="Barbear.com">
+  <!-- Wordmark da Barbear.com em vetor. Largura travada (textLength) para sair igual em qualquer
+       fonte do sistema. Branco para fundo escuro; ".com" e o risco de navalha em laranja da marca. -->
+  <style>
+    .nome { font-family: "Arial Black", "Arial", "Helvetica Neue", Helvetica, sans-serif; font-weight: 900; }
+  </style>
+  <!-- risco de navalha passando por cima das letras -->
+  <g fill="none" stroke="#F27B35" stroke-linecap="round">
+    <line x1="22" y1="22" x2="150" y2="9" stroke-width="4.5"/>
+    <path d="M150 9 l10 -3 -4 9 z" fill="#F27B35" stroke="none"/>
+  </g>
+  <text class="nome" x="2" y="47" font-size="46" fill="#FFFFFF" textLength="196" lengthAdjust="spacingAndGlyphs" letter-spacing="-1">BARBEAR</text>
+  <text class="nome" x="202" y="47" font-size="25" fill="#F27B35" textLength="62" lengthAdjust="spacingAndGlyphs">.com</text>
+</svg>
