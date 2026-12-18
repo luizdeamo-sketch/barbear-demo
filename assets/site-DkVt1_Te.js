@@ -1,4 +1,4 @@
-import{n as e,r as t,t as n}from"./empresa-Rnu_Jtya.js";function r(e,t={}){let r=new URLSearchParams(location.search).get(`b`),i=new URLSearchParams;r&&i.set(`b`,r);for(let[e,n]of Object.entries(t))n&&i.set(e,n);let a=i.toString();return`${n(e)}${a?`?${a}`:``}`}function i(e,r=28){return e.tema.logo_url?`<img src="${t(n(e.tema.logo_url))}" alt="${t(e.nome)}" style="height:${r}px;width:auto">`:`<span class="marca-texto">${t(e.nome)}</span>`}function a(e,t={}){return`
+import{n as e,r as t,t as n}from"./empresa-5wEU01-3.js";function r(e,t={}){let r=new URLSearchParams(location.search).get(`b`),i=new URLSearchParams;r&&i.set(`b`,r);for(let[e,n]of Object.entries(t))n&&i.set(e,n);let a=i.toString();return`${n(e)}${a?`?${a}`:``}`}function i(e,r=28){return e.tema.logo_url?`<img src="${t(n(e.tema.logo_url))}" alt="${t(e.nome)}" style="height:${r}px;width:auto">`:`<span class="marca-texto">${t(e.nome)}</span>`}function a(e,t={}){return`
   <header class="topo">
     <a class="topo-logo" href="${r(`/`)}" aria-label="Início">${i(e)}</a>
     ${t.menu?`<nav class="topo-menu" aria-label="Seções">
