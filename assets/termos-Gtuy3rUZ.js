@@ -1,4 +1,4 @@
-import{r as e}from"./empresa-DG4Mokt3.js";import{n as t,o as n,r,t as i}from"./site-CNzJk20B.js";r(({empresa:r},a)=>{let o=e(r.nome),s=r.cancelarAteHoras;document.title=`Termos e privacidade · ${r.nome}`,a.innerHTML=`
+import{r as e}from"./empresa-D-2O0zl9.js";import{n as t,o as n,r,t as i}from"./site-DHCJ5brH.js";r(({empresa:r},a)=>{let o=e(r.nome),s=r.cancelarAteHoras;document.title=`Termos e privacidade · ${r.nome}`,a.innerHTML=`
     ${t()}
     ${i(r)}
     <main class="secao texto-legal">
